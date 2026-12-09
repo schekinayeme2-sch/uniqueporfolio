@@ -1,146 +1,124 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="porfolio.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maquettes Figma · Schékina YEME</title>
+  <meta name="description" content="Galerie de maquettes Figma : ReadClub, TensionWatch, Le Cercle Pizza et autres parcours mobiles conçus par Schékina YEME." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="porfolio.css" />
 </head>
 <body>
-   <!-- ============================================= -->
-<!-- SECTION "FIGMA / MES MAQUETTES"               -->
-<!-- À coller dans ton portfolio (ex: dans <main>) -->
-<!-- N'oublie pas d'inclure figma.css dans le <head> -->
-<!-- et de copier le dossier assets/figma/ à la racine de ton projet -->
-<!-- ============================================= -->
 
-<section id="figma" class="figma-section">
-  <h2 class="figma-title">Mes maquettes Figma</h2>
-  <p class="figma-intro">Une sélection de maquettes réalisées sur Figma, allant du wireframe à l'interface finalisée.</p>
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="index.html" class="nav-item">Accueil</a>
+      <a href="contenu.html#profil" class="nav-item">Profil</a>
+      <a href="contenu.html#parcours" class="nav-item">Parcours</a>
+      <a href="contenu.html#projets" class="nav-item">Projets &amp; TP</a>
+      <a href="contenu.html#veille" class="nav-item">Veille</a>
+      <a href="contenu.html#competences" class="nav-item">Compétences</a>
+      <a href="contenu.html#certifications" class="nav-item">Certifications</a>
+      <a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" class="nav-btn" download>Mon CV</a>
+    </div>
+  </nav>
 
-  <ul class="figma-list">
+  <header class="page-head">
+    <a href="contenu.html#competences" class="link-arrow" style="margin-bottom:22px;display:inline-flex">← Retour aux compétences</a>
+    <span class="eyebrow">Design UX/UI · Figma</span>
+    <h1 class="section-title">Ma galerie de <span class="grad-text">maquettes</span>.</h1>
+    <p class="section-sub">Six parcours mobiles, du wireframe à l'interface finalisée. Cliquez sur un écran pour l'agrandir.</p>
+  </header>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-15 à 10.04.00.png" alt="Maquette ReadClub" loading="lazy">
-      <div class="figma-caption">
+  <main class="maquettes-grid">
+
+    <article class="maquette reveal" id="readclub">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-15 à 10.04.00.png" alt="Maquette ReadClub — application de lecture communautaire" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">Application mobile · Éditorial</span>
         <h3>ReadClub</h3>
-        <p>Application de lecture communautaire : gestion du compte utilisateur, bibliothèque de livres, suivi de progression, calendrier de séances de lecture et espace d'administration.</p>
+        <p>Application de lecture communautaire : gestion du compte, bibliothèque de livres, suivi de progression, calendrier de séances et espace d'administration.</p>
+        <ul class="stack"><li>Figma</li><li>Parcours complet</li><li>Design system</li></ul>
       </div>
-    </li>
+    </article>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-15 à 10.01.49.png" alt="Maquette TensionWatch" loading="lazy">
-      <div class="figma-caption">
+    <article class="maquette reveal">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-15 à 10.01.49.png" alt="Maquette TensionWatch — application de suivi médical" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">Santé · Accessibilité</span>
         <h3>TensionWatch</h3>
-        <p>Application de suivi médical pour proches aidants : connexion, relevé de tension, rappel des traitements, conseils santé, numéros d'urgence et fiche patient.</p>
+        <p>Suivi médical pour proches aidants : connexion, relevé de tension, rappels de traitement, conseils santé, numéros d'urgence et fiche patient.</p>
+        <ul class="stack"><li>Figma</li><li>Prototype</li><li>Contrastes</li></ul>
       </div>
-    </li>
+    </article>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-15 à 09.58.17.png" alt="Maquette Le Cercle Pizza" loading="lazy">
-      <div class="figma-caption">
+    <article class="maquette reveal">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-15 à 09.58.17.png" alt="Maquette Le Cercle Pizza — application de commande" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">E-commerce · Food</span>
         <h3>Le Cercle Pizza</h3>
-        <p>Application de commande de pizzas : parcours de connexion, catalogue de produits, menu, panier avec code promo et suivi de livraison en temps réel.</p>
+        <p>Commande de pizzas : connexion, catalogue, menu, panier avec code promo et suivi de livraison. Un parcours d'achat pensé pour aller vite.</p>
+        <ul class="stack"><li>Figma</li><li>Tunnel d'achat</li><li>Micro-interactions</li></ul>
       </div>
-    </li>
+    </article>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-25 à 16.19.44.png" alt="Maquette application de restauration" loading="lazy">
-      <div class="figma-caption">
+    <article class="maquette reveal">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-25 à 16.19.44.png" alt="Maquette Food App — onboarding et accueil" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">Onboarding · Food</span>
         <h3>Food App</h3>
-        <p>Application de commande de repas : écrans d'onboarding, page d'accueil personnalisée, catégories et plats populaires.</p>
+        <p>Commande de repas : écrans d'onboarding, accueil personnalisé, catégories et plats populaires. Travail sur la hiérarchie et la lisibilité.</p>
+        <ul class="stack"><li>Figma</li><li>Onboarding</li><li>UI</li></ul>
       </div>
-    </li>
+    </article>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-25 à 16.21.50.png" alt="Maquette Butterfly Design" loading="lazy">
-      <div class="figma-caption">
+    <article class="maquette reveal">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-25 à 16.21.50.png" alt="Maquette Butterfly Design — écran de connexion" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">Branding · Connexion</span>
         <h3>Butterfly Design</h3>
         <p>Écran de connexion pour une application au design épuré, décliné sur plusieurs variantes de charte graphique.</p>
+        <ul class="stack"><li>Figma</li><li>Variantes</li><li>Charte</li></ul>
       </div>
-    </li>
+    </article>
 
-    <li class="figma-item">
-      <img src="figma/Capture d’écran 2026-09-25 à 16.20.59.png" alt="Maquette écran d'accueil et connexion" loading="lazy">
-      <div class="figma-caption">
+    <article class="maquette reveal">
+      <div class="maquette-shot">
+        <img src="figma/Capture d’écran 2026-09-25 à 16.20.59.png" alt="Maquette Welcome / Sign in — onboarding et connexion" loading="lazy" />
+      </div>
+      <div class="maquette-body">
+        <span class="projet-cat">Gabarit · Onboarding</span>
         <h3>Welcome / Sign in</h3>
-        <p>Gabarit d'onboarding et d'écran de connexion, pensé comme base réutilisable pour d'autres projets.</p>
+        <p>Gabarit d'onboarding et d'écran de connexion, pensé comme une base réutilisable pour d'autres projets.</p>
+        <ul class="stack"><li>Figma</li><li>Composants</li><li>Réutilisable</li></ul>
       </div>
-    </li>
+    </article>
 
-  </ul>
-</section>
-<!-- style css-->
-<style>
-  /* ============================= */
-/* STYLE SECTION "FIGMA / MAQUETTES" */
-/* ============================= */
+  </main>
 
-.figma-section {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 60px 20px;
-}
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Schékina YEME. Maquettes réalisées sur Figma.</p>
+        <div class="footer-legal">
+          <a href="contenu.html#projets" class="link-arrow">Voir les projets <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-.figma-title {
-  font-size: 2rem;
-  margin-bottom: 8px;
-  text-align: center;
-}
-
-.figma-intro {
-  text-align: center;
-  color: #666;
-  margin-bottom: 40px;
-}
-
-.figma-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 50px;
-}
-
-.figma-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.figma-item img {
-  width: 100%;
-  max-width: 800px;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  display: block;
-}
-
-.figma-caption {
-  margin-top: 16px;
-  max-width: 600px;
-}
-
-.figma-caption h3 {
-  font-size: 1.2rem;
-  margin-bottom: 6px;
-}
-
-.figma-caption p {
-  color: #555;
-  line-height: 1.5;
-  font-size: 0.95rem;
-}
-
-/* Responsive */
-@media (max-width: 600px) {
-  .figma-title {
-    font-size: 1.5rem;
-  }
-}
-</style>
-
+  <script src="js.js"></script>
 </body>
 </html>

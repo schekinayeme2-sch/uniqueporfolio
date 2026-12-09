@@ -1,0 +1,36 @@
+.DS_Store
+._*
+*.swp
+
+# Fichiers de prévisualisation temporaires
+_preview*.html
+_mobile*.html
+_shot.html
+
+# Anciens exercices et dossiers de travail non publiés
+boostrap/
+functions/
+htmlcss/
+portfolio/
+sch_entrai/
+testPy/
+EXPLE.html
+nabil.html
+navbar.css
+navbar.html
+IMG_9296.jpeg
+tp_corrige 2/
+
+# Alias macOS vers les projets MAMP
+Stage2 copie
+velo copie
+projet_scolaire 2 copie
+CVDUO copie
+
+# On ne garde que la mission Garage GreenRide, utilisée par le portfolio
+MISSIONS/*
+!MISSIONS/GarageGREENride/
+!MISSIONS/GarageGREENride/**
+
+# Vidéo non utilisée
+figma/buterfly.mov

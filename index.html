@@ -3,61 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio BTS SIO</title>
+  <title>Schékina YEME — Portfolio · BTS SIO SLAM</title>
+  <meta name="description" content="Portfolio de Schékina YEME, étudiante en BTS SIO option SLAM : développement web, design UX/UI et prototypage. À la recherche d'une alternance en 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="porfolio.css" />
 </head>
 <body>
 
-<section id="accueil">
-
   <nav class="navbar">
     <div class="nav-links">
-      <a href="#accueil" class="nav-item">Accueil</a>
-      <a href="contenu.html" class="nav-item">Profil</a>
-      <a href="contenu.html" class="nav-item">Parcours</a>
-      <a href="contenu.html" class="nav-item">Projets TP</a>
-      <a href="contenu.html" class="nav-item">Missions</a>
-      <a href="contenu.html" class="nav-item">Certifications</a>
-      <a href="contenu.html" class="nav-item">Veilles</a>
-      <a href="contenu.html" class="nav-item">Compétences</a>
+      <a href="index.html" class="nav-item active">Accueil</a>
+      <a href="contenu.html#profil" class="nav-item">Profil</a>
+      <a href="contenu.html#parcours" class="nav-item">Parcours</a>
+      <a href="contenu.html#projets" class="nav-item">Projets &amp; TP</a>
+      <a href="contenu.html#veille" class="nav-item">Veille</a>
+      <a href="contenu.html#competences" class="nav-item">Compétences</a>
+      <a href="contenu.html#certifications" class="nav-item">Certifications</a>
+      <a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" class="nav-btn" download>Mon CV</a>
     </div>
   </nav>
 
-  <section class="hero">
-    <div class="shape shape-1"></div>
-    <div class="shape shape-2"></div>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="grid"></span>
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+      <span class="shape shape-1" aria-hidden="true"></span>
+      <span class="shape shape-2" aria-hidden="true"></span>
 
-    <h1>Schekina YEME</h1>
-    <h2>Étudiant en BTS SIO – Option SLAM</h2>
-    <h3>Bonjour, je suis <span id="typing"></span></h3>
-    <h4>Bienvenue sur mon Portfolio</h4>
+      <div class="hero-inner">
+        <span class="status-pill">
+          <span class="dot" aria-hidden="true"></span>
+          Disponible pour une alternance · 2026
+        </span>
 
-    <div class="btn-group">
-      <a href="contenu.html" class="btn btn-outline">Découvrir mon profil</a>
+        <h1 class="hero-title">
+          <span class="first">Schékina</span>
+          <span class="last">YEME</span>
+        </h1>
 
-      <div class="btn-row">
-        <a href="https://www.linkedin.com/in/schekina-yeme/" class="btn-ghost">Linkedin</a>
-        <a href="mailto:schekinayeme2@gmail.com" class="btn-ghost">Me contacter</a>
+        <p class="hero-role">Étudiante en BTS SIO — option SLAM · Paris</p>
+
+        <p class="hero-typing">
+          Bonjour, je suis <span id="typing">designer d'interfaces</span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-desc">
+          Je conçois et développe des interfaces web claires, accessibles et concrètes.
+          Du wireframe Figma au site en ligne, j'aime transformer un besoin réel en une expérience
+          simple à utiliser — et agréable à regarder.
+        </p>
+
+        <div class="hero-actions">
+          <a href="contenu.html#profil" class="btn btn-primary">
+            Découvrir mon profil
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" class="btn btn-ghost" download>
+            Télécharger mon CV
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://www.linkedin.com/in/schekina-yeme/" target="_blank" rel="noopener">LinkedIn</a>
+          <span class="sep" aria-hidden="true">·</span>
+          <a href="mailto:schekinayeme2@gmail.com">schekinayeme2@gmail.com</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>3</strong><span>stages tech</span></div>
+          <div><strong>9</strong><span>projets sélectionnés</span></div>
+          <div><strong>6</strong><span>maquettes Figma</span></div>
+          <div><strong>2027</strong><span>Bachelor Full-stack</span></div>
+        </div>
       </div>
 
-      <a href="Schekina_YEME_web_alternance2026_spé_informatique.pdf" class="btn btn-outline">Télécharger mon CV</a>
+      <a href="#apercu" class="scroll-cue">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        Explorer
+      </a>
+    </section>
+
+    <div class="marquee" id="apercu" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+        <span>Figma</span><span>Prototypage</span><span>Design System</span><span>Accessibilité</span><span>Git &amp; GitHub</span>
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+        <span>Figma</span><span>Prototypage</span><span>Design System</span><span>Accessibilité</span><span>Git &amp; GitHub</span>
+      </div>
     </div>
+  </main>
 
-
-  </section>
-
-  <!-- <section class="presentation">
-    <h2 class="présentation-texte">
-      <span class="blanc">L'informatique ne se limite pas à des lignes de code,</span>
-      <span class="gris"> c'est l'art de transformer des idées en solutions concrètes. En BTS SIO, je me spécialise en SLAM, axé sur le développement d'applications.</span>
-    </h2>
-    <p class="sous-titre">
-      Découvrons mon parcours <span class="violet">mes spécialités</span> et mes projets du <span class="rose">BTS.</span>
-    </p> -->
-  </section>
-
-</section>
-
-<script src="js.js"></script>
+  <script src="js.js"></script>
 </body>
 </html>
