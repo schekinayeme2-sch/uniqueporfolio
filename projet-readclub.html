@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadClub — club de lecture PHP/MySQL · Schékina YEME</title>
+  <meta name="description" content="Étude de cas ReadClub : application web PHP/MySQL pour un club de lecture. Bibliothèque, avis modérés, progression, sessions et espace d'administration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="porfolio.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="index.html" class="nav-item">Accueil</a>
+      <a href="contenu.html#profil" class="nav-item">Profil</a>
+      <a href="contenu.html#parcours" class="nav-item">Parcours</a>
+      <a href="contenu.html#projets" class="nav-item active">Projets &amp; TP</a>
+      <a href="contenu.html#veille" class="nav-item">Veille</a>
+      <a href="contenu.html#competences" class="nav-item">Compétences</a>
+      <a href="contenu.html#certifications" class="nav-item">Certifications</a>
+      <a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" class="nav-btn" download>Mon CV</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section case-page">
+      <a href="contenu.html#projets" class="case-back">← Retour aux projets</a>
+
+      <header class="case-head reveal">
+        <span class="eyebrow">Étude de cas · Projet de formation 2026</span>
+        <h1 class="case-title">ReadClub — <span class="grad-text">un club de lecture qui vit en PHP</span></h1>
+        <p class="case-lead">
+          ReadClub est une application web complète pour un club de lecture. Les membres créent leur
+          compte, explorent la bibliothèque, notent les livres et suivent leur progression. Les
+          modérateurs valident les avis et planifient les rencontres, tandis que l'administrateur gère
+          les utilisateurs. Un projet de formation qui m'a fait passer du prototype Figma à une vraie
+          application PHP/MySQL.
+        </p>
+        <ul class="case-meta">
+          <li>Projet de formation</li>
+          <li>PHP</li>
+          <li>MySQL</li>
+          <li>Avis &amp; modération</li>
+          <li>UI/UX</li>
+          <li>2026</li>
+        </ul>
+      </header>
+
+      <figure class="case-shot reveal">
+        <img src="projets/readclub-explore.png" alt="Bibliothèque ReadClub avec les couvertures des livres, les notes moyennes et le nombre d'avis" />
+        <figcaption>Explorer les lectures : couvertures, notes moyennes et nombre d'avis calculés directement depuis MySQL.</figcaption>
+      </figure>
+
+      <h2 class="case-subtitle reveal">Ce que fait l'application</h2>
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <h3>Comptes &amp; rôles</h3>
+          <p>Inscription et connexion avec mots de passe hashés, sessions PHP et trois rôles : membre, modérateur et administrateur. Chaque espace affiche uniquement les actions autorisées.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.05s">
+          <h3>Bibliothèque &amp; recherche</h3>
+          <p>Grille de documents avec couverture, auteur, genre et note moyenne. La recherche instantanée interroge MySQL en AJAX et affiche les résultats sans recharger la page.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.1s">
+          <h3>Avis modérés</h3>
+          <p>Un membre note un livre de 1 à 5 et rédige un commentaire. L'avis part en attente, puis un modérateur le valide avant publication sur la fiche du livre.</p>
+        </article>
+        <article class="case-card reveal">
+          <h3>Progression de lecture</h3>
+          <p>Chaque lecteur enregistre les pages lues et le total. Le profil affiche une barre de progression, les livres terminés et les avis publiés.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.05s">
+          <h3>Sessions de rencontre</h3>
+          <p>Les modérateurs créent des sessions autour d'un livre avec date, lieu ou lien visio. Les membres s'inscrivent et le nombre de participants est calculé en direct.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.1s">
+          <h3>Dashboard admin</h3>
+          <p>Tableau des utilisateurs, changement de rôle, activation ou suppression de compte. Les requêtes préparées et l'échappement des sorties protègent les données.</p>
+        </article>
+      </div>
+
+      <figure class="case-shot reveal" style="margin-top:26px">
+        <img src="projets/readclub-profile.png" alt="Profil ReadClub de Marie Dupont avec ses statistiques, sa progression et ses avis publiés" />
+        <figcaption>Profil membre : lecture en cours, progression et avis publiés après modération.</figcaption>
+      </figure>
+
+      <div class="case-demo reveal">
+        <div>
+          <span class="eyebrow">Démo locale</span>
+          <h3>Lancer ReadClub</h3>
+          <p>
+            L'application tourne sous MAMP avec PHP et MySQL, à l'adresse
+            <code>localhost:8888/readclub/connexion.php</code>. Compte de démonstration :
+            <code>admin@club.fr</code> · mot de passe <code>Admin1234!</code>.
+          </p>
+          <p class="case-note">Démo non hébergée publiquement : MAMP et la base <code>tp</code> doivent être démarrés.</p>
+        </div>
+        <div class="case-actions">
+          <a href="http://localhost:8888/readclub/connexion.php" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+            Ouvrir la démo locale <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="mailto:schekinayeme2@gmail.com?subject=Demande%20de%20d%C3%A9mo%20ReadClub" class="btn btn-ghost btn-sm">
+            Demander une démo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>Schékina YEME</h2>
+          <p>Portfolio 2026 · BTS SIO option SLAM. Design d'interfaces, développement web et prototypage.</p>
+          <span class="status-pill"><span class="dot" aria-hidden="true"></span> Ouverte aux opportunités d'alternance</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contenu.html#profil">Profil</a></li>
+            <li><a href="contenu.html#parcours">Parcours</a></li>
+            <li><a href="contenu.html#projets">Projets &amp; TP</a></li>
+            <li><a href="contenu.html#veille">Veille</a></li>
+            <li><a href="contenu.html#competences">Compétences</a></li>
+            <li><a href="contenu.html#certifications">Certifications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Me contacter</h3>
+          <ul>
+            <li><a href="mailto:schekinayeme2@gmail.com">schekinayeme2@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/schekina-yeme/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" download>Télécharger mon CV</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Schékina YEME. Tous droits réservés.</p>
+        <div class="footer-legal">
+          <span>Conçu et codé avec soin</span>
+          <span>Paris, France</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+</html>

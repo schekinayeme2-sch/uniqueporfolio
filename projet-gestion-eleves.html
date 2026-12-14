@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion des élèves — CRUD PHP/MySQL · Schékina YEME</title>
+  <meta name="description" content="Étude de cas Gestion des élèves : application PHP/MySQL de gestion scolaire avec authentification, CRUD élèves et enseignants, recherche et statistiques." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="porfolio.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="index.html" class="nav-item">Accueil</a>
+      <a href="contenu.html#profil" class="nav-item">Profil</a>
+      <a href="contenu.html#parcours" class="nav-item">Parcours</a>
+      <a href="contenu.html#projets" class="nav-item active">Projets &amp; TP</a>
+      <a href="contenu.html#veille" class="nav-item">Veille</a>
+      <a href="contenu.html#competences" class="nav-item">Compétences</a>
+      <a href="contenu.html#certifications" class="nav-item">Certifications</a>
+      <a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" class="nav-btn" download>Mon CV</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section case-page">
+      <a href="contenu.html#projets" class="case-back">← Retour aux projets</a>
+
+      <header class="case-head reveal">
+        <span class="eyebrow">Étude de cas · Projet de formation 2026</span>
+        <h1 class="case-title">Gestion des élèves — <span class="grad-text">un CRUD scolaire en PHP/MySQL</span></h1>
+        <p class="case-lead">
+          Ce projet de formation est une application de gestion scolaire : authentification, ajout,
+          consultation, modification et suppression d'élèves et d'enseignants, recherche par identifiant,
+          photos de profil et premières statistiques. L'objectif était de manipuler une base MySQL, des
+          formulaires PHP et des requêtes préparées dans un vrai parcours métier.
+        </p>
+        <ul class="case-meta">
+          <li>Projet de formation</li>
+          <li>PHP</li>
+          <li>MySQL</li>
+          <li>PDO</li>
+          <li>CRUD</li>
+          <li>2026</li>
+        </ul>
+      </header>
+
+      <figure class="case-shot reveal">
+        <img src="projets/gestion-eleves-menu.png" alt="Tableau de bord de l'application Gestion des élèves avec les onglets élèves, enseignants et statistiques" />
+        <figcaption>Tableau de bord : accès aux élèves, aux enseignants et aux statistiques depuis une interface simple.</figcaption>
+      </figure>
+
+      <h2 class="case-subtitle reveal">Ce que fait l'application</h2>
+      <div class="case-grid">
+        <article class="case-card reveal">
+          <h3>Authentification &amp; rôles</h3>
+          <p>Connexion par login et mot de passe, sessions PHP et deux profils : responsable et enseignant. Les pages sensibles vérifient la session avant d'afficher les données.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.05s">
+          <h3>Gestion des élèves</h3>
+          <p>Ajout d'un élève avec identifiant, nom, email, téléphone et photo, puis affichage de la liste, fiche détaillée, modification et suppression.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.1s">
+          <h3>Gestion des enseignants</h3>
+          <p>Même logique CRUD pour les enseignants : ajout, recherche, modification, suppression et affichage spécial pour retrouver rapidement une fiche.</p>
+        </article>
+        <article class="case-card reveal">
+          <h3>Recherche &amp; modification</h3>
+          <p>Recherche par numéro d'élève ou d'enseignant, formulaires préremplis et mise à jour des informations en base sans ressaisie complète.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.05s">
+          <h3>Photos &amp; fiches</h3>
+          <p>Upload d'une photo de profil, affichage dans la liste et la fiche, et nettoyage du nom de fichier pour éviter les chemins non contrôlés.</p>
+        </article>
+        <article class="case-card reveal" style="transition-delay:.1s">
+          <h3>Statistiques</h3>
+          <p>Premières requêtes d'agrégation : nombre d'utilisateurs par profil, comptes incomplets, taux d'élèves avec photo et totaux élèves/enseignants.</p>
+        </article>
+      </div>
+
+      <div class="case-demo reveal">
+        <div>
+          <span class="eyebrow">Démo locale</span>
+          <h3>Lancer Gestion des élèves</h3>
+          <p>
+            L'application tourne sous MAMP avec PHP et MySQL, à l'adresse
+            <code>localhost:8888/projet_scolaire%202%20copie/index.php</code>. Compte de démonstration :
+            <code>demo.responsable</code> · mot de passe <code>demo2026</code>.
+          </p>
+          <p class="case-note">Démo non hébergée publiquement : MAMP et la base <code>scolarite_test</code> doivent être démarrés.</p>
+        </div>
+        <div class="case-actions">
+          <a href="http://localhost:8888/projet_scolaire%202%20copie/index.php" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+            Ouvrir la démo locale <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="mailto:schekinayeme2@gmail.com?subject=Demande%20de%20d%C3%A9mo%20Gestion%20des%20%C3%A9l%C3%A8ves" class="btn btn-ghost btn-sm">
+            Demander une démo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h2>Schékina YEME</h2>
+          <p>Portfolio 2026 · BTS SIO option SLAM. Design d'interfaces, développement web et prototypage.</p>
+          <span class="status-pill"><span class="dot" aria-hidden="true"></span> Ouverte aux opportunités d'alternance</span>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contenu.html#profil">Profil</a></li>
+            <li><a href="contenu.html#parcours">Parcours</a></li>
+            <li><a href="contenu.html#projets">Projets &amp; TP</a></li>
+            <li><a href="contenu.html#veille">Veille</a></li>
+            <li><a href="contenu.html#competences">Compétences</a></li>
+            <li><a href="contenu.html#certifications">Certifications</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Me contacter</h3>
+          <ul>
+            <li><a href="mailto:schekinayeme2@gmail.com">schekinayeme2@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/schekina-yeme/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="Alternance_dev_2026_schekina_yeme.pdf.pdf" download>Télécharger mon CV</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Schékina YEME. Tous droits réservés.</p>
+        <div class="footer-legal">
+          <span>Conçu et codé avec soin</span>
+          <span>Paris, France</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js.js"></script>
+</body>
+</html>

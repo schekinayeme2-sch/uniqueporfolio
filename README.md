@@ -10,6 +10,8 @@ Design d'interfaces, développement web et prototypage.
 - `maquettes.html` — galerie de maquettes Figma
 - `projet-crm.html` — étude de cas ProspectRadar, le CRM de prospection SEO
 - `projet-fair-repair.html` — étude de cas Fair Repair
+- `projet-readclub.html` — étude de cas ReadClub, le club de lecture PHP/MySQL
+- `projet-gestion-eleves.html` — étude de cas Gestion des élèves, le CRUD scolaire PHP/MySQL
 - `miabesneaker/index.html` — boutique e-commerce Miabesneaker
 
 ## Lancer le portfolio en local
@@ -24,13 +26,20 @@ Puis ouvrir `http://127.0.0.1:8765/`.
 
 ## Démos des applications PHP
 
-Les études de cas ProspectRadar et Fair Repair renvoient vers des applications
-PHP/MySQL qui tournent sous MAMP, et non sur GitHub Pages :
+Les études de cas ProspectRadar, Fair Repair, ReadClub et Gestion des élèves
+renvoient vers des applications PHP/MySQL qui tournent sous MAMP, et non sur
+GitHub Pages :
 
 - ProspectRadar : `http://localhost:8888/Stage2%20copie/`
 - Fair Repair : `http://localhost:8888/velo%20copie/`
+- ReadClub : `http://localhost:8888/readclub/connexion.php`
+- Gestion des élèves : `http://localhost:8888/projet_scolaire%202%20copie/index.php`
 
-Compte de démonstration ProspectRadar : `admin@prospectradar.fr` / `radar2026`.
+Comptes de démonstration :
+
+- ProspectRadar : `admin@prospectradar.fr` / `radar2026`
+- ReadClub : `admin@club.fr` / `Admin1234!`
+- Gestion des élèves : `demo.responsable` / `demo2026`
 
 ## Stack
 
